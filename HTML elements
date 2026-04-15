@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>mount caramel book club</title>
+    </head>
+    <body>
+
+        <!--Heading-->
+        <h1>mount caramel Book club</h1>
+
+         <!--navigation-->
+         <ul>
+         <li><a href="Index.html">home</a></li>
+         <li><a href="https://dyslexiafoundaion.org/books-children-books" target= _blank">online Resources</a></li>
+         <li><a href="#">Reading groups</a></li>
+         <li><a href="#">Contact us</a></li>
+         </ul>
+
+        <!--Intro-->
+        <h2>Welcome to mount caramel book club</h2>
+        <p>the mount caramel book club is a community of book readers in mount caramel school</p>
+
+        <!--content-1-->
+        <h2>meet our teachers</h2>
+        <h3>miss Emma</h3>
+        <p>She teaches elementry school kids. She has a bachelor's degree in Elementry education</p>
+        <h3>Ms.caroline</h3>
+        <p>She teaches secondary school and high school kids. she has a Master's in Arts....</p>
+
+        <!--Content-2-->
+        <h2>Book review</h2>
+        <h3>Alice in the wonderland</h3>
+        <strong>Amit: </strong><q>I loved reading this book. A must read it for everyone</q>
+        <p><strong>Shekhar: </strong><q>I really enjoyed reading this book</q></p>
+
+        <!--Bestseller section-->
+        <h2>best sellers</h2>
+        <em>The woman in the window</em> by  <em>A.J.finn </em><br>
+        <em>Stand by me: </em> by <em>S.D.Robertson </em><br>
+        <b>One in a million:</b> by <em>Lindsey Kelk </em><br>
+
+        <!--Contact info-->
+        <h2>Contact Us Mrs. Caroline</h2>
+        <p>phone no. +1124533</p>
+        <address>36th Main, Palm street, Delhi-36035</address>
+    </body>
+</html>
